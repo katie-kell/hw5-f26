@@ -10,6 +10,7 @@ window.addEventListener("load", function() {
 	document.querySelector("#play").addEventListener("click", function() { // add event listener to play button
 		console.log("Play Video");
 		video.play();
+		document.querySelector("#volume").textContent = Math.round(video.volume * 100) + "%";
 	});
 
 	document.querySelector("#slider").addEventListener("input", function() { // add event listener to slider id 
@@ -20,6 +21,7 @@ window.addEventListener("load", function() {
 	document.querySelector("#pause").addEventListener("click", function() { // add event listener to pause button
 		console.log("Pause Video");
 		video.pause();
+		document.querySelector("#volume").textContent = Math.round(video.volume * 100) + "%";
 	});
 
 	document.querySelector("#slower").addEventListener("click", function() { // Keep 90% of the current speed to slow down by 10% incrementally
@@ -65,4 +67,5 @@ window.addEventListener("load", function() {
 });
 
 // resources used: https://www.w3schools.com/tags/ref_av_dom.asp, https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement, https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener, I asked ChatGPT why clicking Original logged false, and it helped me understand that false meant the oldSchool class had been removed.
+// The autograder said the volume was wrong after clicking Play, so I asked ChatGPT for help. It showed me how to display the current volume as a percentage in the Play listener.
 
