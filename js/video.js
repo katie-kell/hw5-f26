@@ -63,3 +63,6 @@ window.addEventListener("load", function() {
 	});
 
 });
+
+// resources used: https://www.w3schools.com/tags/ref_av_dom.asp, https://developer.mozilla.org/en-US/docs/Web/API/HTMLMediaElement, https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener, I asked ChatGPT why clicking Original logged false, and it helped me understand that false meant the oldSchool class had been removed.
+
